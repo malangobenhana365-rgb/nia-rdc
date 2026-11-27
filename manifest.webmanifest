@@ -1,7 +1,7 @@
 {
   "name": "NIA RDC",
   "short_name": "NIA RDC",
-  "start_url": "./index.html",
+  "start_url": "./splash.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#ffffff",

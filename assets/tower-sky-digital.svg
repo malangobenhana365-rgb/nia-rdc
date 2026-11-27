@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Tower Sky Digital</title>
+  <desc id="desc">Logo bleu et orange de Tower Sky Digital, avec des bâtiments, une orbite et la devise Innover aujourd’hui, bâtir demain.</desc>
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#04c9ff"/><stop offset=".42" stop-color="#0756df"/><stop offset="1" stop-color="#061b68"/></linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ffb000"/><stop offset="1" stop-color="#ff5a00"/></linearGradient>
+    <linearGradient id="darkblue" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#123da7"/><stop offset="1" stop-color="#06164f"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.4"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#00134d" flood-opacity=".2"/></filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <!-- Stylized T and skyline -->
+    <path d="M124 204 557 42l-12 93-180 68v278h-91V236l-150 56z" fill="url(#blue)"/>
+    <path d="m124 204 433-162-10 21-400 151z" fill="#11c9ff" opacity=".8"/>
+    <path d="M388 204h72v278h-72z" fill="url(#darkblue)"/>
+    <path d="M474 268 541 219v263h-67z" fill="url(#darkblue)"/>
+    <path d="M547 230 608 277v205h-61z" fill="url(#blue)"/>
+    <path d="M619 313 670 348v134h-51z" fill="url(#darkblue)"/>
+    <path d="M316 268h46v214h-46z" fill="#08266f"/>
+    <g fill="#32d7ff">
+      <path d="M490 294h20v19h-20zM490 327h20v19h-20zM490 360h20v19h-20zM490 393h20v19h-20z"/>
+      <path d="M562 278h18v18h-18zM562 309h18v18h-18zM562 340h18v18h-18zM562 371h18v18h-18zM562 402h18v18h-18z"/>
+      <path d="M634 358h14v14h-14zM634 384h14v14h-14zM634 410h14v14h-14z"/>
+    </g>
+    <!-- Digital pixels -->
+    <g fill="url(#blue)"><path d="M662 58h25v25h-25zM704 91h28v28h-28zM747 55h22v22h-22zM773 102h25v25h-25zM687 139h24v24h-24z"/></g>
+    <path d="M762 58h28v28h-28zM735 143h25v25h-25z" fill="url(#orange)"/>
+    <!-- Orbit swoosh -->
+    <path d="M159 426c154 44 380 20 544-72 77-43 126-91 141-128-7 58-62 123-147 172-177 102-432 134-596 71-45-17-68-42-68-68 25 14 67 21 126 25z" fill="url(#blue)"/>
+    <path d="M120 405c174 54 421 22 588-78 57-34 96-70 116-103-13 54-66 109-149 156-183 104-443 132-606 63-36-15-58-34-66-54 28 9 67 14 117 16z" fill="url(#orange)"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <text x="500" y="588" fill="#071b57" font-size="103" font-weight="900" letter-spacing="-5">TOWER SKY</text>
+    <path d="m785 510 22 52-20-10-17 19z" fill="url(#orange)"/>
+    <path d="M110 613h230M660 613h230" stroke="#07328f" stroke-width="7" stroke-linecap="round"/>
+    <text x="500" y="626" fill="#07328f" font-size="39" font-weight="700" letter-spacing="20">DIGITAL</text>
+    <text x="500" y="705" fill="#0a286c" font-size="40" font-style="italic" font-weight="700">Innover aujourd’hui,</text>
+    <text x="500" y="754" fill="#0a286c" font-size="40" font-style="italic" font-weight="700">bâtir demain</text>
+    <path d="M326 778c101-45 245-47 348-7" fill="none" stroke="url(#orange)" stroke-width="8" stroke-linecap="round"/>
+    <rect x="95" y="812" width="810" height="57" rx="28" fill="url(#darkblue)" stroke="url(#orange)" stroke-width="7"/>
+    <text x="500" y="849" fill="#fff" font-size="23" font-style="italic" font-weight="700">Technologie  |  Innovation  |  Solutions numériques</text>
+  </g>
+</svg>
